@@ -6,6 +6,7 @@
 //
 
 import Foundation
+import UIKit
 import ComposableArchitecture
 
 @ObservableState
@@ -33,6 +34,7 @@ struct AppState: Equatable {
         petDeathDay: nil
     )
     var tabBar = TabBarFeature.State()
+    var showUpdateAlert = false
 }
 
 @CasePathable
@@ -44,6 +46,8 @@ enum AppAction {
     case onboardingIntroduce(OnboardingIntroduceAction)
     case tabBar(TabBarFeature.Action)
     case loginSucceeded(hasProfile: Bool)
+    case updateAlertConfirmed
+    case updateAlertDismissed
 }
 
 struct AppReducer: Reducer {
@@ -73,8 +77,20 @@ struct AppReducer: Reducer {
                 state.destination = .login
                 return .none
 
-            case .splash(.delegate(.alreadyOnboarded)):
+            case .splash(.delegate(.alreadyOnboarded(let needsUpdate))):
                 state.destination = .tabBar
+                state.showUpdateAlert = needsUpdate
+                return .none
+
+            case .updateAlertConfirmed:
+                state.showUpdateAlert = false
+                if let url = URL(string: "https://apps.apple.com/app/id6791101641") {
+                    UIApplication.shared.open(url)
+                }
+                return .none
+
+            case .updateAlertDismissed:
+                state.showUpdateAlert = false
                 return .none
 
             case .loginSucceeded(let hasProfile):
