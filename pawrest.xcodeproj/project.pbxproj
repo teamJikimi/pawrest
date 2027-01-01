@@ -20,8 +20,19 @@
 		F6FAD4242FBEC4E100040703 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = F6FAD4232FBEC4E100040703 /* FirebaseStorage */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		F696966E30E80F170034D59E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 43BA8D7B2F7E2F8700540947 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 43BA8D822F7E2F8700540947;
+			remoteInfo = pawrest;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
 		43BA8D832F7E2F8700540947 /* pawrest.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = pawrest.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F696966A30E80F170034D59E /* pawrestTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = pawrestTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		F6CD1E852FBCF3C70065FFC9 /* Development.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Development.xcconfig; sourceTree = "<group>"; };
 		F6CEF19830165CA7009FE8CD /* Local.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Local.xcconfig; sourceTree = "<group>"; };
 		F6DE6ADE3034A25B0029B52A /* Secrets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Secrets.swift; sourceTree = "<group>"; };
@@ -47,6 +58,11 @@
 			path = pawrest;
 			sourceTree = "<group>";
 		};
+		F696966B30E80F170034D59E /* pawrestTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = pawrestTests;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -65,6 +81,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		F696966730E80F170034D59E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -79,6 +102,7 @@
 			isa = PBXGroup;
 			children = (
 				43BA8D852F7E2F8700540947 /* pawrest */,
+				F696966B30E80F170034D59E /* pawrestTests */,
 				43956F0B2F894E60003FDE1F /* Frameworks */,
 				43BA8D842F7E2F8700540947 /* Products */,
 				F6CD1E872FBCF3C70065FFC9 /* Config */,
@@ -90,6 +114,7 @@
 			isa = PBXGroup;
 			children = (
 				43BA8D832F7E2F8700540947 /* pawrest.app */,
+				F696966A30E80F170034D59E /* pawrestTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -144,6 +169,29 @@
 			productReference = 43BA8D832F7E2F8700540947 /* pawrest.app */;
 			productType = "com.apple.product-type.application";
 		};
+		F696966930E80F170034D59E /* pawrestTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F696967230E80F170034D59E /* Build configuration list for PBXNativeTarget "pawrestTests" */;
+			buildPhases = (
+				F696966630E80F170034D59E /* Sources */,
+				F696966730E80F170034D59E /* Frameworks */,
+				F696966830E80F170034D59E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F696966F30E80F170034D59E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F696966B30E80F170034D59E /* pawrestTests */,
+			);
+			name = pawrestTests;
+			packageProductDependencies = (
+			);
+			productName = pawrestTests;
+			productReference = F696966A30E80F170034D59E /* pawrestTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -151,11 +199,15 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 2640;
+				LastSwiftUpdateCheck = 2620;
 				LastUpgradeCheck = 2660;
 				TargetAttributes = {
 					43BA8D822F7E2F8700540947 = {
 						CreatedOnToolsVersion = 26.4;
+					};
+					F696966930E80F170034D59E = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = 43BA8D822F7E2F8700540947;
 					};
 				};
 			};
@@ -181,6 +233,7 @@
 			projectRoot = "";
 			targets = (
 				43BA8D822F7E2F8700540947 /* pawrest */,
+				F696966930E80F170034D59E /* pawrestTests */,
 			);
 		};
 /* End PBXProject section */
@@ -195,6 +248,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		F696966830E80F170034D59E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
@@ -206,7 +266,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		F696966630E80F170034D59E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F696966F30E80F170034D59E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 43BA8D822F7E2F8700540947 /* pawrest */;
+			targetProxy = F696966E30E80F170034D59E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		43BA8D8E2F7E2F8900540947 /* Debug */ = {
@@ -428,6 +503,50 @@
 			};
 			name = Release;
 		};
+		F696967030E80F170034D59E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4U5H969Z3G;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jikimi.pawrestTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/pawrest.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/pawrest";
+			};
+			name = Debug;
+		};
+		F696967130E80F170034D59E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4U5H969Z3G;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jikimi.pawrestTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/pawrest.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/pawrest";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -445,6 +564,15 @@
 			buildConfigurations = (
 				43BA8D912F7E2F8900540947 /* Debug */,
 				43BA8D922F7E2F8900540947 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F696967230E80F170034D59E /* Build configuration list for PBXNativeTarget "pawrestTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F696967030E80F170034D59E /* Debug */,
+				F696967130E80F170034D59E /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
